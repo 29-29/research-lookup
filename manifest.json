@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "Research Lookup",
     "version": "0.1",
-    "permissions": ["contextMenus"],
+    "permissions": ["contextMenus", "storage", "action"],
     "background": {
         "service_worker": "background.js"
     }
