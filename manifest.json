@@ -2,7 +2,11 @@
     "manifest_version": 3,
     "name": "Research Lookup",
     "version": "0.1",
-    "permissions": ["contextMenus", "storage", "action"],
+    "permissions": ["contextMenus", "storage"],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Research Lookup Settings"
+    },
     "background": {
         "service_worker": "background.js"
     }
